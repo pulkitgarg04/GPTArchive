@@ -17,14 +17,14 @@ export default function Footer() {
             </p>
             <div className="flex space-x-4 mt-4">
               <Link
-                href="https://x.com/pulkitgarg04"
+                href="https://x.com/pulkitgxrg"
                 className="text-gray-600 hover:text-emerald-600 transition-colors"
               >
                 <Twitter className="h-5 w-5" />
                 <span className="sr-only">X</span>
               </Link>
               <Link
-                href="https://github.com/pulkitgarg04"
+                href="https://github.com/pulkitgxrg"
                 className="text-gray-600 hover:text-emerald-600 transition-colors"
               >
                 <Github className="h-5 w-5" />
@@ -68,17 +68,17 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="https://github.com/pulkitgarg04/GPTArchive" className="text-gray-600 hover:text-emerald-600 transition-colors">
+                <Link href="https://github.com/pulkitgxrg/GPTArchive" className="text-gray-600 hover:text-emerald-600 transition-colors">
                   Source Code
                 </Link>
               </li>
               <li>
-                <Link href="https://github.com/pulkitgarg04/GPTArchive/blob/main/PRIVACY_POLICY.md" className="text-gray-600 hover:text-emerald-600 transition-colors">
+                <Link href="https://github.com/pulkitgxrg/GPTArchive/blob/main/PRIVACY_POLICY.md" className="text-gray-600 hover:text-emerald-600 transition-colors">
                   Privacy Policy
                 </Link>
               </li>
               <li>
-                <Link href="https://github.com/pulkitgarg04/GPTArchive/blob/main/CONTRIBUTING.md" className="text-gray-600 hover:text-emerald-600 transition-colors">
+                <Link href="https://github.com/pulkitgxrg/GPTArchive/blob/main/CONTRIBUTING.md" className="text-gray-600 hover:text-emerald-600 transition-colors">
                   Contribute
                 </Link>
               </li>
@@ -90,7 +90,7 @@ export default function Footer() {
           <p>
             &copy; {new Date().getFullYear()} GPTArchive. All rights reserved. Made with ❤️ by {" "}
             <a
-              href="https://github.com/pulkitgarg04"
+              href="https://github.com/pulkitgxrg"
               target="_blank"
               rel="noopener noreferrer"
               className="text-emerald-600 hover:underline"
